@@ -20,8 +20,6 @@ Open `http://127.0.0.1:4173`. No build step or backend is required. All informat
 
 Canonical and social URLs, schema.org IDs, sitemap and the resource map use `https://deallens.cc/`. Serve the homepage at `/` and the three guides at their `.html` paths. After deploying, confirm those URLs work publicly and submit `/sitemap.xml` to Google Search Console and Bing Webmaster Tools. Update both the visible FAQ and its JSON-LD whenever answers change. The calculator's formulas should stay aligned with `../src/lib/model.ts`. Structured data describes the actual site and product; no review or rating data is fabricated.
 
-## Chrome Web Store launch
+## Chrome Web Store
 
-The public listing has not launched. The homepage has a real disabled button (no destination and no JavaScript click handler), so users cannot be sent to an unpublished page. The website calculator and walkthrough remain available.
-
-After verifying the public listing URL, replace the disabled `.store-cta` button in `index.html` with an anchor using that URL, keeping the existing button classes. Remove the `store-status` message and update the visible launch language and availability FAQ/JSON-LD, plan descriptions, resource guides and `llms.txt`. When available, buy or restore Pro in the installed extension; the website does not collect payments.
+The homepage links to the published [DealLens listing on the Chrome Web Store](https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok). Users can buy or restore Pro in the installed extension; the website does not collect payments. The free website calculator and walkthrough remain available.
