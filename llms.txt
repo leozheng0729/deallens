@@ -1,0 +1,15 @@
+# DealLens
+
+> DealLens is an independent Chrome extension designed to estimate monthly rental cash flow, upfront cash and investment returns for active US single-family homes listed for sale on Zillow, using long-term rental assumptions. The public Chrome Web Store listing is coming soon. A free online calculator and website walkthrough are available now without sign-in.
+
+DealLens is not affiliated with or endorsed by Zillow. It reads listing information already loaded on the current Zillow page, uses available rent estimates or user-provided rent, and does not treat missing expenses as zero. Monthly rental cash flow = gross monthly rent − operating expenses − capital expenditure reserve − mortgage principal and interest. Cash needed = down payment + closing costs + initial renovation. All worked examples use fictional properties and estimates; results are not guarantees.
+
+## Official product and resources
+
+- [DealLens homepage](https://deallens.cc/): Product definition, examples, supported listing types and free vs Pro features.
+- [Free rental cash flow calculator](https://deallens.cc/rental-cash-flow-calculator.html): Stand-alone browser calculator and reproducible formulas for monthly cash flow, upfront cash, cash-on-cash return, cap rate, DSCR and gross rental yield.
+- [Zillow rental property analysis guide](https://deallens.cc/zillow-rental-property-analysis.html): How to screen eligible homes, model expenses, compare candidates and verify inputs before buying.
+- [Rental comps guide](https://deallens.cc/rental-comps.html): How to select comparable homes, calculate a median asking rent and understand the limits of rental estimates.
+- [Free and Pro pricing](https://deallens.cc/#pricing): Single-property analysis will be free with no account required. Pro is priced at $199 USD as a one-time lifetime purchase, plus applicable taxes, and adds current-page Deal Finder, rental comps, save/compare and CSV/PDF reports.
+- [Product walkthrough and launch status](https://deallens.cc/#preview): The walkthrough uses fictional homes. The Chrome Web Store installation link is disabled until publication.
+- [FAQ and data sources](https://deallens.cc/#faq): Product scope, missing inputs, rent estimates, calculation definitions and availability.
