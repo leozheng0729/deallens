@@ -10,7 +10,7 @@ DealLens is not affiliated with or endorsed by Zillow. It reads listing informat
 - [Free rental cash flow calculator](https://deallens.cc/rental-cash-flow-calculator.html): Stand-alone browser calculator and reproducible formulas for monthly cash flow, upfront cash, cash-on-cash return, cap rate, DSCR and gross rental yield.
 - [Zillow rental property analysis guide](https://deallens.cc/zillow-rental-property-analysis.html): How to screen eligible homes, model expenses, compare candidates and verify inputs before buying.
 - [Rental comps guide](https://deallens.cc/rental-comps.html): How to select comparable homes, calculate a median asking rent and understand the limits of rental estimates.
-- [Free and Pro pricing](https://deallens.cc/#pricing): Single-property analysis is free with no account required. Pro is priced at $199 USD as a one-time lifetime purchase, plus applicable taxes, and adds current-page Deal Finder, rental comps, save/compare and CSV/PDF reports.
+- [Free and Pro pricing](https://deallens.cc/#pricing): Single-property analysis and three successful current-page scans per browser profile are free with no account required. Pro is priced at $199 USD as a one-time lifetime purchase, plus applicable taxes, and adds unlimited scans, rental comps, save/compare and CSV/PDF reports.
 - [Product walkthrough](https://deallens.cc/#preview): The walkthrough uses fictional homes.
 - [DealLens on the Chrome Web Store](https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok): Install the Chrome extension.
 - [FAQ and data sources](https://deallens.cc/#faq): Product scope, missing inputs, rent estimates, calculation definitions and availability.
