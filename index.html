@@ -6,7 +6,7 @@
 <title>Zillow Rental Cash Flow Calculator for Chrome | DealLens</title>
 <meta name="description" content="Calculate monthly rental cash flow, upfront cash, cash-on-cash return and cap rate for Zillow homes. Try the free calculator or install DealLens for Chrome.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#18283D">
+<meta name="theme-color" content="#0E1B2C">
 <link rel="canonical" href="https://deallens.cc/">
 <meta property="og:url" content="https://deallens.cc/">
 <meta property="og:image" content="https://deallens.cc/assets/social-preview.png">
@@ -24,6 +24,7 @@
 <meta name="twitter:description" content="Calculate rental income, expenses and cash flow before buying a single-family rental. Try the free calculator or install DealLens for Chrome.">
 <link rel="icon" href="assets/icon.png" type="image/png">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/demo.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,7 +82,23 @@
         },
         {
           "@type": "Offer",
-          "name": "DealLens Pro",
+          "name": "DealLens Pro Monthly",
+          "price": "12",
+          "priceCurrency": "USD",
+          "priceSpecification": {"@type": "UnitPriceSpecification", "price": "12", "priceCurrency": "USD", "unitText": "month"},
+          "description": "Full Pro access, billed monthly. Renews automatically."
+        },
+        {
+          "@type": "Offer",
+          "name": "DealLens Pro Yearly",
+          "price": "99",
+          "priceCurrency": "USD",
+          "priceSpecification": {"@type": "UnitPriceSpecification", "price": "99", "priceCurrency": "USD", "unitText": "year"},
+          "description": "Full Pro access, billed annually. Renews automatically."
+        },
+        {
+          "@type": "Offer",
+          "name": "DealLens Pro Lifetime",
           "price": "199",
           "priceCurrency": "USD",
           "description": "One-time lifetime access for unlimited current-page scans, rental comps, saved comparisons and report exports."
@@ -90,8 +107,9 @@
       "featureList": [
         "Single-property rental investment analysis",
         "Monthly cash flow, cash needed, cash-on-cash return, cap rate and DSCR",
-        "Deal Finder: filter the current Zillow results page by upfront cash and monthly cash flow",
-        "Pro: rental comps, save and compare, CSV and PDF export"
+        "Deal Finder: three free search-page scans per browser profile, with filters for upfront cash and monthly cash flow",
+        "Fill missing rents in eligible listings by ZIP code and bedroom count",
+        "Pro: unlimited current-page scans, nearby rental comps, saved deals, side-by-side comparison for two to five homes, and CSV or printable PDF reports"
       ],
       "url": "https://deallens.cc/"
     },
@@ -189,7 +207,7 @@
           "name": "How much does DealLens Pro cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "DealLens Pro is priced at $199 USD for lifetime access, with a one-time payment and no automatic renewal. Applicable taxes are calculated at checkout. The free plan does not require payment."
+            "text": "DealLens Pro costs $12 USD per month, $99 USD per year, or $199 USD once for lifetime access. All three plans include the same Pro features. Monthly and yearly plans renew automatically; you can stop future renewals through Manage or cancel subscription in DealLens. Lifetime access has no renewal. Stripe calculates applicable taxes at checkout."
           }
         },
         {
@@ -221,16 +239,16 @@
 <a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ============ HEADER ============ -->
-<header class="site-header">
+<header class="site-header home-header">
   <div class="nav-wrap">
     <a href="index.html" class="logo" aria-label="DealLens home">
       <svg width="26" height="26" viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#18283D"/><path d="M7 14.5 14 9l7 5.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 13.5V19h9v-5.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 17.3h8" stroke="#0C9A8B" stroke-width="2" stroke-linecap="round"/></svg>
       DealLens
     </a>
     <nav class="nav-links" id="site-navigation" aria-label="Main navigation">
-      <a href="#how">How It Works</a>
-      <a href="#features">How estimates work</a>
-      <a href="#example">Worked Example</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="rental-cash-flow-calculator.html">Calculator</a>
       <a href="#guides">Guides</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -246,395 +264,343 @@
 
 <main id="main" tabindex="-1">
 <section class="hero" aria-labelledby="hero-heading">
-  <div class="wrap">
-    <p class="eyebrow">DealLens for Chrome</p>
-    <h1 id="hero-heading">Screen Zillow homes by upfront cash and rental cash flow, with sources you can check.</h1>
-    <div class="hero-actions">
-      <a href="https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok" class="btn btn-accent btn-lg">Add to Chrome</a>
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="hero-dot" aria-hidden="true"></span> DealLens for Chrome</p>
+      <h1 id="hero-heading">Screen Zillow homes by upfront cash and monthly cash flow, with sources you can check.</h1>
+      <div class="hero-actions">
+        <a href="https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok" class="btn btn-accent btn-lg">Add to Chrome <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
-  </div>
-</section>
 
-<section class="section soft" id="why" aria-labelledby="proof-heading">
-  <div class="wrap proof-grid">
-    <div class="f-copy">
-      <p class="eyebrow">Illustrated with fictional listings</p>
-      <h2 class="section-h" id="proof-heading">See what qualifies, what falls short, and what’s missing</h2>
-      <p>Say you can put in $80,000 upfront and want at least $200 a month after costs. In this example, 101 Example Lane meets both targets, 123 Sample Street exceeds the budget, and 303 Model Court needs a rent estimate.</p>
-      <p>DealLens screens active US single-family homes for sale for long-term rentals. It works with the listings already loaded on the current Zillow page.</p>
-      <a href="#example" class="text-link">Check the math on the $300,000 example →</a>
-    </div>
-    <div class="proof-visual" role="img" aria-label="Illustration of four sample Zillow listings. One $300,000 home shows $2,500 in estimated monthly rent, $84,000 in upfront cash and $128 in monthly cash flow.">
-      <div class="mock">
-        <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">zillow.com/homes/for-sale/Austin-TX</div></div>
-        <div class="mock-dlbar">
-          <span class="b"><svg width="13" height="13" viewBox="0 0 16 16"><rect width="16" height="16" rx="4" fill="#0C9A8B"/><path d="M4 8.5 6.8 11 12 5.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>DealLens</span>
-          <span class="t on">Analyze this page</span><span class="t">Deal Finder</span><span class="t">Settings</span>
-          <span class="cnt">32 eligible · 20 estimated · 12 need data</span>
-        </div>
-        <div class="mock-body">
-          <div class="mock-map">
-            <svg viewBox="0 0 200 360" preserveAspectRatio="xMidYMid slice"><rect width="200" height="360" fill="#EEF2F5"/><g stroke="#DDE3EA" stroke-width="6" fill="none"><path d="M0 90h200M0 220h200M60 0v360M150 0v360"/></g><path d="M0 300 Q100 280 200 310" stroke="#CFE0EA" stroke-width="10" fill="none"/></svg>
-            <div class="mock-pin" style="left:22px;top:56px">$240K</div><div class="mock-pin" style="left:104px;top:140px">$300K</div><div class="mock-pin" style="left:30px;top:250px">$350K</div>
+    <figure class="screen-example">
+      <div class="screen-comparison">
+        <div class="screen-side">
+          <p class="screen-label"><span aria-hidden="true">01</span> Zillow search</p>
+          <div class="screen-card original-screen">
+            <svg class="screen-map" viewBox="0 0 200 132" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <rect width="200" height="132" fill="#e8eeeb"/>
+              <path d="M0 74C40 81 48 125 101 132H0Zm144-74h56v50l-29-6z" fill="#d4e4d9"/>
+              <path d="M0 110c45-21 45-30 99-37s64-34 101-45" fill="none" stroke="#c6dbdf" stroke-width="11"/>
+              <path d="M-8 40l216 50M-8 15l216 52M-8 67l216 49M33-10L3 142M74-10L52 142M119-10L101 142M158-10l-15 152M189-10l-17 152" fill="none" stroke="#fafbf8" stroke-width="5"/>
+              <path d="M-8 52l216 53M128-10l-19 152" fill="none" stroke="#fff" stroke-width="9"/>
+              <g fill="#3d736c" stroke="#fff" stroke-width="2"><circle cx="81" cy="51" r="7"/><circle cx="139" cy="77" r="7"/><circle cx="111" cy="103" r="7"/></g>
+            </svg>
+            <ul class="original-list" aria-label="Example Zillow listings and asking prices">
+              <li><span>123 Sample St</span><strong>$300,000</strong></li>
+              <li><span>101 Example Ln</span><strong>$240,000</strong></li>
+              <li><span>303 Model Ct</span><strong>$280,000</strong></li>
+            </ul>
           </div>
-          <div class="mock-results">
-            <div class="mock-card">
-              <div class="mock-photo"><svg viewBox="0 0 300 74" preserveAspectRatio="xMidYMid slice"><rect width="300" height="74" fill="#C6D5E1"/><rect y="48" width="300" height="26" fill="#B2C6A6"/><path d="M90 48 L150 16 L210 48 Z" fill="#8B6B5A"/><rect x="104" y="45" width="92" height="29" fill="#EDE7DD"/><rect x="144" y="56" width="16" height="18" fill="#7A5C4B"/><rect x="120" y="51" width="16" height="13" fill="#A8CBD9"/></svg></div>
-              <div class="mock-ci"><div class="p">$300,000</div><div class="s">3 bd · 2 ba · 123 Sample Street</div></div>
-              <div class="mock-mod"><div class="h"><span>DealLens · Estimated</span><span class="src">Rent: Zillow est.</span></div><div class="cf">Cash flow <b class="pos">+$128/mo</b></div><div class="m"><span>Rent <b>$2,500</b></span><span>Cash <b>$84,000</b></span></div></div>
+        </div>
+
+        <div class="screen-side">
+          <p class="screen-label"><span aria-hidden="true">02</span> With DealLens</p>
+          <div class="screen-card finder-screen">
+            <div class="finder-top">
+              <img src="assets/icon.png" alt="" width="27" height="27">
+              <strong>Deal Finder</strong>
+              <span>Current page</span>
             </div>
-            <div class="mock-card">
-              <div class="mock-photo"><svg viewBox="0 0 300 74" preserveAspectRatio="xMidYMid slice"><rect width="300" height="74" fill="#C0D0DE"/><rect y="48" width="300" height="26" fill="#AEC2A8"/><path d="M80 48 L150 14 L220 48 Z" fill="#6E5B4E"/><rect x="98" y="45" width="104" height="29" fill="#F0ECE4"/><rect x="146" y="56" width="16" height="18" fill="#5C4A3E"/><rect x="118" y="51" width="18" height="13" fill="#A8CBD9"/></svg></div>
-              <div class="mock-ci"><div class="p">$240,000</div><div class="s">3 bd · 2 ba · 101 Example Lane</div></div>
-              <div class="mock-mod"><div class="h"><span>DealLens · Estimated</span><span class="src">Rent: Zillow est.</span></div><div class="cf">Cash flow <b class="pos">+$312/mo</b></div><div class="m"><span>Rent <b>$2,300</b></span><span>Cash <b>$67,200</b></span></div></div>
-            </div>
-            <div class="mock-card">
-              <div class="mock-photo"><svg viewBox="0 0 300 74" preserveAspectRatio="xMidYMid slice"><rect width="300" height="74" fill="#C4D3DF"/><rect y="48" width="300" height="26" fill="#B2C6A6"/><path d="M85 48 L150 18 L215 48 Z" fill="#7C6558"/><rect x="100" y="45" width="100" height="29" fill="#E4DED3"/><rect x="146" y="56" width="16" height="18" fill="#6A5448"/></svg></div>
-              <div class="mock-ci"><div class="p">$350,000</div><div class="s">4 bd · 2 ba · 202 Demo Avenue</div></div>
-              <div class="mock-mod"><div class="h"><span>DealLens · Estimated</span><span class="src">Rent: Zillow est.</span></div><div class="cf">Cash flow <b class="neg">−$159/mo</b></div><div class="m"><span>Rent <b>$2,500</b></span><span>Cash <b>$98,000</b></span></div></div>
-            </div>
-            <div class="mock-card">
-              <div class="mock-photo"><svg viewBox="0 0 300 74" preserveAspectRatio="xMidYMid slice"><rect width="300" height="74" fill="#CBD9E3"/><rect y="48" width="300" height="26" fill="#B6C8AA"/><path d="M88 48 L150 20 L212 48 Z" fill="#84705F"/><rect x="102" y="45" width="96" height="29" fill="#E9E4DA"/><rect x="146" y="56" width="16" height="18" fill="#685848"/></svg></div>
-              <div class="mock-ci"><div class="p">$280,000</div><div class="s">3 bd · 2 ba · 303 Model Court</div></div>
-              <div class="mock-mod"><div class="h"><span>DealLens · Needs data</span><span class="src muted">Rent unavailable</span></div><div class="cf muted">Cash flow — <span style="font-size:8px">· Add rent to estimate</span></div><div class="m"><span>Rent <b class="muted">—</b></span><span>Cash <b>$78,400</b></span></div></div>
-            </div>
+            <dl class="finder-targets">
+              <div><dt>Max cash needed</dt><dd>$80,000</dd></div>
+              <div><dt>Min monthly cash flow</dt><dd>$200<span> / mo</span></dd></div>
+            </dl>
+            <ul class="finder-results" aria-label="Example screening results">
+              <li>
+                <div class="finder-row-top"><strong>101 Example Ln</strong><span class="result-state state-match">Matches</span></div>
+                <p>$67,200 cash needed <span aria-hidden="true">·</span> <b class="pos">+$312/mo</b></p>
+                <small>Rent: Zillow estimate</small>
+              </li>
+              <li>
+                <div class="finder-row-top"><strong>123 Sample St</strong><span class="result-state state-below">Below target</span></div>
+                <p>$84,000 cash needed <span aria-hidden="true">·</span> <b>+$128/mo</b></p>
+                <small>Rent: Zillow estimate</small>
+              </li>
+              <li>
+                <div class="finder-row-top"><strong>303 Model Ct</strong><span class="result-state state-missing">Needs data</span></div>
+                <p>Rent unavailable</p>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
-      <div class="iframe-note">Illustration using fictional homes and sample assumptions</div>
+      <figcaption>Same three homes, screened against your numbers. <span>Illustration · fictional listings</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="product-facts" id="why">
+  <div class="wrap">
+    <p><strong>Free to start</strong><span>Single-home analysis and three successful page scans</span></p>
+    <p><strong>Built for long-term rentals</strong><span>Active US single-family homes for sale</span></p>
+    <p><strong>Works on Zillow</strong><span>Independent Chrome extension; current page only</span></p>
+  </div>
+</div>
+
+<section class="section" id="example" aria-labelledby="example-heading">
+  <div class="wrap example-grid">
+    <div>
+      <p class="eyebrow">Worked example · 123 Sample Street</p>
+      <h2 class="section-h" id="example-heading">Where does +$128 a month come from?</h2>
+      <p class="section-sub">On this fictional $300,000 home, a $2,500 estimated rent leaves about $128 after the mortgage, operating costs and reserves.</p>
+      <div class="example-cash"><strong>$84,000</strong><span>Cash needed: $75,000 down payment + $9,000 closing costs, with no initial repairs in this example.</span></div>
+      <a class="text-link" href="rental-cash-flow-calculator.html">Try the free calculator with your own numbers →</a>
+    </div>
+    <div class="calculation-card">
+      <p class="eyebrow">Monthly breakdown</p>
+      <dl>
+        <div><dt>Estimated rent</dt><dd>$2,500</dd></div>
+        <div><dt>Operating costs</dt><dd>−$900</dd></div>
+        <div><dt>Capital expense reserve</dt><dd>−$50</dd></div>
+        <div><dt>Mortgage (principal &amp; interest)</dt><dd>≈ −$1,422</dd></div>
+        <div class="calculation-total"><dt>Estimated monthly cash flow</dt><dd>≈ +$128</dd></div>
+      </dl>
+      <details class="example-assumptions">
+        <summary>See all example assumptions</summary>
+        <p>25% down, 6.5% annual interest, 30-year loan, 3% closing costs, $0 initial repairs. Monthly costs: $300 tax, $150 insurance, no HOA, $0 other; 5% vacancy, 8% management, 5% maintenance and 2% capital expense reserve, each based on rent.</p>
+      </details>
     </div>
   </div>
 </section>
 
-<!-- ============ 3. HOW IT WORKS (5 frames) ============ -->
-<section class="section" id="how" data-demo>
-  <div class="wrap">
+<section class="section soft" id="features" aria-labelledby="sources-heading">
+  <div class="wrap" id="data-sources">
+    <p class="eyebrow">Data sources</p>
+    <h2 class="section-h" id="sources-heading">Know where the rent came from.</h2>
+    <p class="section-sub">DealLens labels the rent source and shows which costs came from the listing or from your assumptions. If an input is missing, the home stays in Needs data until you fill it.</p>
+    <div class="source-grid">
+      <article class="source-card">
+        <span class="source-chip"><i aria-hidden="true"></i> Zillow estimate</span>
+        <h3>Check the listing first</h3>
+        <p>Use the Rent Zestimate when it’s available. It’s a model estimate and can differ from what the home actually rents for.</p>
+      </article>
+      <article class="source-card">
+        <span class="source-chip"><i aria-hidden="true"></i> Rental comps · Pro</span>
+        <h3>Compare nearby asking rents</h3>
+        <p>Review similar active rentals, then use the median of at least three qualifying listings. Asking rent is different from a signed lease.</p>
+        <a class="text-link" href="rental-comps.html">See how rental comps work →</a>
+      </article>
+      <article class="source-card">
+        <span class="source-chip"><i aria-hidden="true"></i> Your rent</span>
+        <h3>Enter your own estimate</h3>
+        <p>If you have a local rent estimate, enter it yourself. DealLens labels it as your input, so it stays distinct from a Zillow estimate.</p>
+        <a class="text-link" href="zillow-rent-zestimate-missing.html">What to do when Rent Zestimate is missing →</a>
+      </article>
+    </div>
+    <p class="source-note"><strong>Your numbers stay in your browser.</strong> DealLens reads listings already loaded on the current page. Calculations, settings and saved deals are stored locally; sign-in and payment verification use online services.</p>
+  </div>
+</section>
+
+<section class="section" id="how" aria-labelledby="how-heading" data-tour>
+  <div class="wrap" id="preview">
     <div class="center">
       <div class="eyebrow">How it works</div>
-      <h2 class="section-h">How to analyze a rental property on Zillow</h2>
-      <p class="section-sub">Follow a fictional search from the first estimate to a shortlist. You can try screening three real Zillow pages for free. Saving, comparing and exporting require Pro.</p>
+      <h2 class="section-h" id="how-heading">See DealLens in action</h2>
+      <p class="section-sub">Screen a page of Zillow listings or break down the numbers on a single home.</p>
     </div>
 
-    <div class="demo">
-      <div class="demo-steps" aria-label="Product walkthrough steps">
-        <button class="demo-step active" type="button"><span class="n">1</span><span><span class="t">Search on Zillow</span><span class="d">Browse single-family homes on a normal Zillow results page.</span></span></button>
-        <button class="demo-step" type="button"><span class="n">2</span><span><span class="t">Set your assumptions</span><span class="d">25% down, 6.5% interest, 30-year loan, $100,000 available cash — all adjustable.</span></span></button>
-        <button class="demo-step" type="button"><span class="n">3</span><span><span class="t">See the numbers</span><span class="d">See estimated monthly cash flow, upfront cash and the sources behind both.</span></span></button>
-        <button class="demo-step" type="button"><span class="n">4</span><span><span class="t">Find matching deals</span><span class="d">Filter by cash flow ≥ $0 and cash needed ≤ $100,000, then sort.</span></span></button>
-        <button class="demo-step" type="button"><span class="n">5</span><span><span class="t">Compare and export</span><span class="d">With Pro, compare selected homes side by side and preview a PDF report.</span></span></button>
+    <div class="tour" aria-label="DealLens product demos">
+      <div class="tour-tabs" role="tablist" aria-label="Choose a demo" hidden>
+        <button type="button" id="tour-batch-tab" role="tab" aria-selected="true" aria-controls="tour-batch">Batch analysis <small>20 sec</small></button>
+        <button type="button" id="tour-single-tab" role="tab" aria-selected="false" aria-controls="tour-single" tabindex="-1">Single-property analysis <small>10 sec</small></button>
       </div>
 
-      <div class="demo-stage">
-        <!-- Frame 1 -->
-        <div class="demo-frame active">
-          <div class="mock">
-            <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">zillow.com/homes/for-sale/Austin-TX</div></div>
-            <div class="mock-body"><div class="mock-map"><svg viewBox="0 0 200 360" preserveAspectRatio="xMidYMid slice"><rect width="200" height="360" fill="#EEF2F5"/><g stroke="#DDE3EA" stroke-width="6" fill="none"><path d="M0 90h200M0 220h200M60 0v360M150 0v360"/></g></svg></div><div class="mock-results">
-              <div class="mock-card"><div class="mock-photo"><svg viewBox="0 0 300 74"><rect width="300" height="74" fill="#C6D5E1"/><rect y="48" width="300" height="26" fill="#B2C6A6"/><path d="M90 48 L150 16 L210 48 Z" fill="#8B6B5A"/></svg></div><div class="mock-ci"><div class="p">$300,000</div><div class="s">3 bd · 2 ba · 1,600 sqft</div></div></div>
-              <div class="mock-card"><div class="mock-photo"><svg viewBox="0 0 300 74"><rect width="300" height="74" fill="#C0D0DE"/><rect y="48" width="300" height="26" fill="#AEC2A8"/><path d="M80 48 L150 14 L220 48 Z" fill="#6E5B4E"/></svg></div><div class="mock-ci"><div class="p">$240,000</div><div class="s">3 bd · 2 ba · 1,420 sqft</div></div></div>
-              <div class="mock-card"><div class="mock-photo"><svg viewBox="0 0 300 74"><rect width="300" height="74" fill="#C4D3DF"/><rect y="48" width="300" height="26" fill="#B2C6A6"/><path d="M85 48 L150 18 L215 48 Z" fill="#7C6558"/></svg></div><div class="mock-ci"><div class="p">$350,000</div><div class="s">4 bd · 2 ba · 1,850 sqft</div></div></div>
-              <div class="mock-card"><div class="mock-photo"><svg viewBox="0 0 300 74"><rect width="300" height="74" fill="#CBD9E3"/><rect y="48" width="300" height="26" fill="#B6C8AA"/><path d="M88 48 L150 20 L212 48 Z" fill="#84705F"/></svg></div><div class="mock-ci"><div class="p">$280,000</div><div class="s">3 bd · 2 ba · 1,510 sqft</div></div></div>
-            </div></div>
-          </div>
-        </div>
-        <!-- Frame 2 -->
-        <div class="demo-frame">
-          <div class="mock">
-            <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">DealLens · Investment settings</div></div>
-            <div style="padding:26px 30px;background:#fff;min-height:360px">
-              <div style="font-size:20px;font-weight:800;color:var(--navy-700)">Investment settings</div>
-              <div style="font-size:12px;color:var(--ink-3);margin-top:4px">Set your numbers once. Compare every property using the same assumptions.</div>
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px">
-                <div style="border:1px solid var(--border);border-radius:8px;padding:11px 13px"><div style="font-size:10px;color:var(--ink-3)">Available cash</div><div style="font-size:18px;font-weight:800;color:var(--navy-700)">$100,000</div></div>
-                <div style="border:1px solid var(--border);border-radius:8px;padding:11px 13px"><div style="font-size:10px;color:var(--ink-3)">Down payment</div><div style="font-size:18px;font-weight:800;color:var(--navy-700)">25%</div></div>
-                <div style="border:1px solid var(--border);border-radius:8px;padding:11px 13px"><div style="font-size:10px;color:var(--ink-3)">Interest rate</div><div style="font-size:18px;font-weight:800;color:var(--navy-700)">6.5%</div></div>
-                <div style="border:1px solid var(--border);border-radius:8px;padding:11px 13px"><div style="font-size:10px;color:var(--ink-3)">Loan term</div><div style="font-size:18px;font-weight:800;color:var(--navy-700)">30 years</div></div>
+      <section class="tour-panel" id="tour-batch" data-film="batch" data-scene="browse" aria-labelledby="tour-batch-tab">
+        <div class="tour-window" aria-hidden="true">
+          <div class="tour-browser"><span class="tour-dots"><i></i><i></i><i></i></span><span class="tour-url">zillow.com · Austin, TX homes for sale</span><span class="tour-sample">Fictional listings</span></div>
+          <div class="tour-viewport">
+            <div class="tour-camera">
+              <div class="tour-page tour-search" data-scenes="browse scan results">
+                <div class="tour-toolbar"><span class="tour-brand"><img src="assets/icon.png" width="20" height="20" alt=""> DealLens</span><span class="tour-ui-btn" data-point="analyze">Analyze this page</span><span class="tour-ui-btn secondary">Deal Finder</span><span class="tour-toolbar-count" data-count>4 loaded listings</span></div>
+                <div class="tour-results-heading"><div><span class="tour-search-label">Sample search</span><span class="tour-mobile-count" data-mobile-count>4 loaded listings</span><strong>Austin, TX homes for sale</strong></div><span class="tour-status">Current page</span></div>
+                <div class="tour-properties">
+                  <article class="tour-property">
+                    <div class="tour-house tour-house-a"><i></i></div>
+                    <div class="tour-property-name"><b>$300,000</b><span>123 Sample Street</span></div>
+                    <div class="demo-listing-panel tour-estimate" data-flow="positive"><span>Cash flow</span><strong>+$128<small>/mo</small></strong><span>Cash needed · $84,000</span></div>
+                    <div class="tour-loading"><i></i> Analyzing…</div>
+                  </article>
+                  <article class="tour-property">
+                    <div class="tour-house tour-house-b"><i></i></div>
+                    <div class="tour-property-name"><b>$240,000</b><span>101 Example Lane</span></div>
+                    <div class="demo-listing-panel tour-estimate" data-flow="positive"><span>Cash flow</span><strong>+$312<small>/mo</small></strong><span>Cash needed · $67,200</span></div>
+                    <div class="tour-loading"><i></i> Analyzing…</div>
+                  </article>
+                  <article class="tour-property">
+                    <div class="tour-house tour-house-c"><i></i></div>
+                    <div class="tour-property-name"><b>$350,000</b><span>202 Demo Avenue</span></div>
+                    <div class="demo-listing-panel tour-estimate" data-flow="negative"><span>Cash flow</span><strong>−$159<small>/mo</small></strong><span>Cash needed · $98,000</span></div>
+                    <div class="tour-loading"><i></i> Analyzing…</div>
+                  </article>
+                  <article class="tour-property">
+                    <div class="tour-house tour-house-d"><i></i></div>
+                    <div class="tour-property-name"><b>$280,000</b><span>303 Model Court</span></div>
+                    <div class="demo-listing-panel tour-estimate" data-flow="missing"><span>Needs data</span><strong>—</strong><span>Monthly rent missing</span></div>
+                    <div class="tour-loading"><i></i> Analyzing…</div>
+                  </article>
+                </div>
               </div>
-              <div style="margin-top:14px;font-size:11px;color:var(--teal-700);background:var(--teal-050);border-radius:6px;padding:8px 11px">Adjustable example assumptions · edit any value</div>
-            </div>
-          </div>
-        </div>
-        <!-- Frame 3 -->
-        <div class="demo-frame">
-          <div class="mock">
-            <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">zillow.com/homes/for-sale/Austin-TX</div></div>
-            <div class="mock-dlbar"><span class="b">DealLens</span><span class="t on">Analyze this page</span><span class="t">Deal Finder</span><span class="cnt">20 estimated</span></div>
-            <div class="mock-body"><div class="mock-results" style="grid-template-columns:1fr 1fr;padding:14px">
-              <div class="mock-card"><div class="mock-ci" style="padding:10px"><div class="p">$300,000 · 123 Sample Street</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf">Cash flow <b class="pos">+$128/mo</b></div><div class="m"><span>Rent <b>$2,500</b></span><span>CoC <b>1.83%</b></span><span>Cash <b>$84,000</b></span></div></div></div>
-              <div class="mock-card"><div class="mock-ci" style="padding:10px"><div class="p">$240,000 · 101 Example Lane</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf">Cash flow <b class="pos">+$312/mo</b></div><div class="m"><span>Rent <b>$2,300</b></span><span>CoC <b>5.58%</b></span><span>Cash <b>$67,200</b></span></div></div></div>
-              <div class="mock-card"><div class="mock-ci" style="padding:10px"><div class="p">$350,000 · 202 Demo Avenue</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf">Cash flow <b class="neg">−$159/mo</b></div><div class="m"><span>Rent <b>$2,500</b></span><span>CoC <b class="neg">−1.95%</b></span><span>Cash <b>$98,000</b></span></div></div></div>
-              <div class="mock-card"><div class="mock-ci" style="padding:10px"><div class="p">$280,000 · 303 Model Court</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf muted">Cash flow —</div><div class="m"><span class="muted">Add rent to estimate</span></div></div></div>
-            </div></div>
-          </div>
-        </div>
-        <!-- Frame 4 -->
-        <div class="demo-frame">
-          <div class="mock">
-            <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">DealLens · Deal Finder</div></div>
-            <div style="padding:22px 24px;background:#fff;min-height:360px">
-              <div style="font-size:18px;font-weight:800;color:var(--navy-700)">Deal Finder <span style="font-size:11px;color:var(--ink-3);font-weight:500">· Current page only</span></div>
-              <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap"><span style="border:1px solid var(--border-strong);border-radius:6px;padding:7px 11px;font-size:11px">Cash flow / mo ≥ $0</span><span style="border:1px solid var(--border-strong);border-radius:6px;padding:7px 11px;font-size:11px">Cash needed ≤ $100,000</span><span style="border:1px solid var(--teal-600);border-radius:6px;padding:7px 11px;font-size:11px;color:var(--teal-700);background:var(--teal-050)">Sort: Cash flow high → low</span></div>
-              <div style="margin-top:18px;border-top:1px solid var(--border)">
-                <div style="display:flex;justify-content:space-between;padding:11px 8px;border-bottom:1px solid var(--border-soft);font-size:12px"><span style="font-weight:700;color:var(--navy-700)">101 Example Lane · $240,000</span><span class="pos" style="font-weight:800">+$312/mo · 5.58%</span></div>
-                <div style="display:flex;justify-content:space-between;padding:11px 8px;border-bottom:1px solid var(--border-soft);font-size:12px"><span style="font-weight:700;color:var(--navy-700)">123 Sample Street · $300,000</span><span class="pos" style="font-weight:800">+$128/mo · 1.83%</span></div>
-                <div style="display:flex;justify-content:space-between;padding:11px 8px;border-bottom:1px solid var(--border-soft);font-size:12px;opacity:.55"><span style="color:var(--navy-700)">202 Demo Avenue · $350,000</span><span class="neg" style="font-weight:800">−$159/mo</span></div>
-                <div style="display:flex;justify-content:space-between;padding:11px 8px;font-size:12px;opacity:.55"><span style="color:var(--navy-700)">303 Model Court · $280,000</span><span class="muted">Needs data</span></div>
+              <div class="tour-page tour-finder" data-scenes="filter repair" hidden>
+                <div class="tour-toolbar"><span class="tour-brand"><img src="assets/icon.png" width="20" height="20" alt=""> Deal Finder</span><span class="tour-toolbar-count">Current page only</span></div>
+                <div class="tour-finder-body">
+                  <div class="tour-fields">
+                    <div class="tour-field" data-point="budget"><span>Max cash needed</span><b data-budget>Any</b></div>
+                    <div class="tour-field" data-point="cashflow"><span>Min monthly cash flow</span><b data-cash-flow>Any</b></div>
+                  </div>
+                  <div class="tour-groups"><span data-all>All 4</span><span data-matches>Matches 1</span><span data-point="needs" data-needs>Needs data 1</span></div>
+                  <div class="tour-finder-list">
+                    <div class="tour-finder-row tour-keep"><div><b>101 Example Lane</b><small>$67,200 cash needed</small></div><strong class="pos">+$312/mo</strong></div>
+                    <div class="tour-finder-row tour-drop"><div><b>123 Sample Street</b><small>$84,000 cash needed</small></div><strong class="pos">+$128/mo</strong></div>
+                    <div class="tour-finder-row tour-drop"><div><b>202 Demo Avenue</b><small>$98,000 cash needed</small></div><strong class="neg">−$159/mo</strong></div>
+                    <div class="tour-finder-row tour-repair-row"><div><b>303 Model Court</b><small data-rent-label>Monthly rent missing</small></div><span class="tour-ui-btn" data-point="rent">Add rent</span><strong class="tour-repaired-value pos">+$203/mo</strong></div>
+                  </div>
+                  <div class="tour-rent-editor"><span>Estimated monthly rent</span><div class="tour-field" data-point="rent-entry"><b data-rent-value>$</b><small>/mo</small></div><span class="tour-ui-btn" data-point="save-rent">Save rent</span></div>
+                  <div class="tour-match-note" data-match-note>1 home meets both targets</div>
+                </div>
               </div>
+              <div class="tour-pointer" data-pointer hidden><svg viewBox="0 0 24 28" width="22" height="25" fill="#14263b" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"><path d="M3 2v20l5.3-4 3.8 8 3.6-1.8-3.9-8.2 6.8-.7z"/></svg></div>
             </div>
           </div>
         </div>
-        <!-- Frame 5 -->
-        <div class="demo-frame">
-          <div class="mock">
-            <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">DealLens · Report preview</div></div>
-            <div style="padding:26px 30px;background:#EEF2F7;min-height:360px">
-              <div style="background:#fff;border-radius:8px;padding:22px 26px;box-shadow:var(--sh-sm);max-width:520px;margin:0 auto">
-                <div style="display:flex;justify-content:space-between;border-bottom:2px solid var(--navy-700);padding-bottom:10px"><span style="font-weight:800;color:var(--navy-700);font-size:14px">DealLens</span><span style="font-size:10px;color:var(--ink-3)">Generated December 19, 2026</span></div>
-                <div style="font-size:19px;font-weight:800;color:var(--navy-700);margin-top:14px">Rental investment shortlist</div>
-                <div style="display:flex;gap:14px;margin-top:14px;padding:10px;background:var(--bg-soft);border-radius:6px;font-size:11px"><span class="pos" style="font-weight:800">101 Example Lane</span><span class="pos" style="font-weight:800">123 Sample Street</span></div>
-                <div style="margin-top:14px;font-size:11px;line-height:1.9;color:var(--ink-2)">Cash flow: <b class="pos">+$312/mo</b> · <b class="pos">+$128/mo</b><br>Cash-on-cash: <b>5.58%</b> · <b>1.83%</b><br>Cash needed: <b>$67,200</b> · <b>$84,000</b></div>
-                <div style="margin-top:16px;padding-top:10px;border-top:1px solid var(--border);text-align:center;font-size:10px;color:var(--ink-3)">Generated by DealLens · Estimates only</div>
+
+        <div class="tour-meta">
+          <div class="tour-caption"><p class="tour-kicker" data-progress>Batch analysis · 1 / 5</p><h3 data-title>One Zillow page, four possible deals</h3><p data-caption>See the homes Zillow has already loaded and analyze them together.</p></div>
+          <div class="tour-controls" data-controls hidden>
+            <button type="button" class="btn btn-primary tour-play" data-play>▶ Play demo</button>
+            <button type="button" class="btn btn-outline" data-replay>Replay</button>
+            <button type="button" class="tour-arrow" data-prev aria-label="Previous scene">←</button>
+            <button type="button" class="tour-arrow" data-next aria-label="Next scene">→</button>
+          </div>
+        </div>
+        <div class="tour-timeline" aria-label="Batch demo scenes" data-chapters hidden>
+          <button type="button">1. Search</button><button type="button">2. Scan</button><button type="button">3. Results</button><button type="button">4. Filter</button><button type="button">5. Fill rent</button>
+        </div>
+        <noscript><p class="note-inline">Scan the loaded listings, set cash needed to $80,000 or less and monthly cash flow to $200 or more, then add rent for any home that needs it.</p></noscript>
+      </section>
+
+      <section class="tour-panel" id="tour-single" data-film="single" data-scene="listing" aria-labelledby="tour-single-tab">
+        <div class="tour-window" aria-hidden="true">
+          <div class="tour-viewport">
+            <div class="tour-camera">
+              <div class="tour-browser"><span class="tour-dots"><i></i><i></i><i></i></span><span class="tour-url">zillow.com · 123 Sample Street</span><span class="tour-sample">Fictional listing</span><span class="tour-extension-icon" data-point="extension"><img src="assets/icon.png" width="22" height="22" alt=""></span></div>
+              <div class="tour-page tour-single">
+                <div class="tour-zillow-header"><strong>Zillow</strong><span>Home details</span></div>
+                <div class="tour-single-body">
+                  <div class="tour-single-listing"><div class="tour-house tour-house-a"><i></i></div><span>Single-family home for sale</span><strong>$300,000</strong><b>123 Sample Street</b><small>3 beds · 2 baths · 1,600 sq ft</small></div>
+                </div>
+                <div class="tour-extension-popup">
+                  <div class="tour-popup-heading"><img src="assets/icon.png" width="32" height="32" alt=""><div><b>DealLens</b><small>Rental cash flow calculator for Zillow</small></div></div>
+                  <p class="tour-popup-status"><i></i> On a Zillow listing</p>
+                  <p class="tour-popup-free">Free single-property analysis. No sign-in.</p>
+                  <span class="tour-ui-btn" data-point="investment">Investment analysis <small>Free</small></span>
+                  <div class="tour-popup-assumptions"><b>Your assumptions</b><dl><div><dt>Down payment</dt><dd>25%</dd></div><div><dt>Rate</dt><dd>6.5%</dd></div><div><dt>Term</dt><dd>30 years</dd></div></dl></div>
+                </div>
+                <div class="tour-single-analysis">
+                  <div class="tour-analysis-heading"><div><b>Investment analysis</b><p>Free single-property analysis · No sign-in required</p></div><span>×</span></div>
+                  <div class="tour-analysis-body" data-analysis-body>
+                    <div class="tour-analysis-property"><b>123 Sample Street</b><small>3 bd · 2 ba · 1,600 sqft · Single-family</small></div>
+                    <div class="tour-analysis-price"><div><span>Listing price</span><b>$300,000</b></div><div><span>Modeled price</span><b>$300,000</b></div><span class="tour-status">Edit numbers</span></div>
+                    <div class="tour-single-total" data-point="metrics"><div><span>Cash flow</span><strong class="pos">+$128<small>/mo</small></strong></div><div><span>Cash-on-cash</span><strong>1.83%</strong></div><div><span>Cash needed</span><strong>$84,000</strong></div></div>
+                    <div class="tour-single-rent"><span>Est. rent <b>$2,500/mo</b></span><span>Zillow estimate</span></div>
+                    <div class="tour-single-breakdown" data-point="breakdown"><b>Monthly breakdown</b><table class="tour-expenses"><thead><tr><th>Item</th><th>Monthly</th><th>Source</th></tr></thead><tbody><tr><td>Estimated rent</td><td>$2,500</td><td>Zillow estimate</td></tr><tr><td>Operating costs</td><td>−$900</td><td>Your assumptions</td></tr><tr><td>Repair reserve</td><td>−$50</td><td>2% of rent</td></tr><tr><td>Mortgage</td><td>≈ −$1,422</td><td>Principal &amp; interest</td></tr><tr><td>Estimated cash flow</td><td>≈ +$128</td><td>After modeled costs</td></tr></tbody></table></div>
+                  </div>
+                </div>
               </div>
-              <div style="text-align:center;margin-top:16px"><span class="btn btn-accent">PDF report preview</span></div>
+              <div class="tour-pointer" data-pointer hidden><svg viewBox="0 0 24 28" width="22" height="25" fill="#14263b" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"><path d="M3 2v20l5.3-4 3.8 8 3.6-1.8-3.9-8.2 6.8-.7z"/></svg></div>
             </div>
           </div>
         </div>
-
-        <div class="demo-caption">
-          <span class="progress" data-progress>Step 1 of 5</span>
-          <span data-caption>Browse single-family homes on a normal Zillow results page.</span>
-          <span class="demo-controls"><button type="button" data-prev aria-label="Previous step">←</button><button type="button" data-next aria-label="Next step">→</button></span>
+        <div class="tour-meta">
+          <div class="tour-caption"><p class="tour-kicker" data-progress>Single-property analysis · 1 / 3</p><h3 data-title>Open DealLens on a Zillow listing</h3><p data-caption>On the home’s detail page, click the DealLens icon in Chrome’s toolbar.</p></div>
+          <div class="tour-controls" data-controls hidden>
+            <button type="button" class="btn btn-primary tour-play" data-play>▶ Play demo</button>
+            <button type="button" class="btn btn-outline" data-replay>Replay</button>
+            <button type="button" class="tour-arrow" data-prev aria-label="Previous scene">←</button>
+            <button type="button" class="tour-arrow" data-next aria-label="Next scene">→</button>
+          </div>
         </div>
-        <p class="note-inline">The walkthrough does not play automatically. Select a step or use the Previous and Next buttons.</p>
-      </div>
+        <div class="tour-timeline" aria-label="Single-property demo scenes" data-chapters hidden>
+          <button type="button">1. Listing</button><button type="button">2. Analyze</button><button type="button">3. Breakdown</button>
+        </div>
+        <noscript><p class="note-inline">Open a Zillow listing, click the DealLens icon in Chrome, and select Investment analysis. The right-hand panel shows the estimated monthly cash flow, cash needed, and a cost breakdown.</p></noscript>
+      </section>
     </div>
+    <p class="note-inline tour-foot">The demo plays when it comes into view. You can pause it or choose a scene below the preview. Estimates are illustrative; batch analysis covers only the listings Zillow has loaded on the current page.</p>
   </div>
 </section>
 
-<!-- ============ 4. CORE FEATURES ============ -->
-<section class="section soft" id="features">
-  <div class="wrap">
-    <div class="center">
-      <div class="eyebrow">What the extension shows</div>
-      <h2 class="section-h">Follow each estimate back to the inputs</h2>
-      <p class="section-sub">These illustrations show where estimates appear, which numbers you can edit, and what DealLens shows when information is missing.</p>
-    </div>
-
-    <!-- Feature A -->
-    <div class="feature-row">
-      <div class="f-copy">
-        <div class="kicker">A · On the search page</div>
-        <h3>Cash flow on every eligible listing</h3>
-        <p>See estimated monthly cash flow and cash needed right on Zillow search cards, along with the rent source and whether taxes, insurance or HOA came from the listing or your assumptions.</p>
-        <ul class="f-list">
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Batch estimates depend on available listing data and your assumptions</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Missing rent shows “Rent unavailable” — never a fabricated number</li>
-        </ul>
-      </div>
-      <div class="f-visual">
-        <div class="mock">
-          <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">zillow.com/homes/for-sale/Austin-TX</div></div>
-          <div class="mock-dlbar"><span class="b">DealLens</span><span class="t on">Analyze this page</span><span class="cnt">Current page only</span></div>
-          <div class="mock-results" style="padding:12px;grid-template-columns:1fr 1fr">
-            <div class="mock-card"><div class="mock-ci" style="padding:9px"><div class="p">$300,000</div><div class="s">123 Sample Street</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf">Cash flow <b class="pos">+$128/mo</b></div><div class="m"><span>Rent <b>$2,500</b></span><span>CoC <b>1.83%</b></span></div></div></div>
-            <div class="mock-card"><div class="mock-ci" style="padding:9px"><div class="p">$240,000</div><div class="s">101 Example Lane</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf">Cash flow <b class="pos">+$312/mo</b></div><div class="m"><span>Rent <b>$2,300</b></span><span>CoC <b>5.58%</b></span></div></div></div>
-            <div class="mock-card"><div class="mock-ci" style="padding:9px"><div class="p">$350,000</div><div class="s">202 Demo Avenue</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf">Cash flow <b class="neg">−$159/mo</b></div><div class="m"><span>Rent <b>$2,500</b></span><span>CoC <b class="neg">−1.95%</b></span></div></div></div>
-            <div class="mock-card"><div class="mock-ci" style="padding:9px"><div class="p">$280,000</div><div class="s">303 Model Court</div></div><div class="mock-mod" style="margin:0 6px 6px"><div class="cf muted">Cash flow —</div><div class="m"><span class="muted">Rent unavailable</span></div></div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Feature B -->
-    <div class="feature-row reverse">
-      <div class="f-copy">
-        <div class="kicker">B · Deal Finder</div>
-        <h3>Filter Zillow homes by cash flow and upfront cash</h3>
-        <p>Set your own thresholds, sort by monthly cash flow, and separate matches from below-target and needs-data homes. Analysis applies to the currently loaded search page.</p>
-        <ul class="f-list">
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Start with maximum upfront cash and minimum monthly cash flow. Advanced filters are optional.</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Missing inputs stay in “Needs data,” separate from homes that miss your targets</li>
-        </ul>
-      </div>
-      <div class="f-visual">
-        <div class="mock">
-          <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">DealLens · Deal Finder</div></div>
-          <div style="padding:20px 22px;background:#fff;min-height:300px">
-            <div style="font-size:16px;font-weight:800;color:var(--navy-700)">Deal Finder</div>
-            <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><span style="border:1px solid var(--border);border-radius:5px;padding:6px 9px;font-size:10px">Cash flow ≥ $0</span><span style="border:1px solid var(--border);border-radius:5px;padding:6px 9px;font-size:10px">Cash needed ≤ $100,000</span></div>
-            <div style="display:flex;gap:16px;margin-top:14px;font-size:11px;font-weight:700;border-bottom:1px solid var(--border);padding-bottom:8px"><span style="color:var(--teal-700)">Matches 4</span><span style="color:var(--ink-3)">Below target 16</span><span style="color:var(--ink-3)">Needs data 12</span></div>
-            <div style="font-size:11.5px;line-height:2.1;color:var(--ink-2);margin-top:6px"><div style="display:flex;justify-content:space-between"><span>101 Example Lane</span><b class="pos">+$312 · 5.58%</b></div><div style="display:flex;justify-content:space-between"><span>123 Sample Street</span><b class="pos">+$128 · 1.83%</b></div><div style="display:flex;justify-content:space-between;opacity:.6"><span>202 Demo Avenue</span><b class="neg">−$159</b></div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Feature C -->
-    <div class="feature-row">
-      <div class="f-copy">
-        <div class="kicker">C · Free · Investment analysis</div>
-        <h3>Calculate rental income, expenses and mortgage payments</h3>
-        <p>Open the full monthly breakdown, then edit purchase price, loan terms, tax, insurance, maintenance, vacancy and reserves. Source labels distinguish Zillow estimates, listing data and your own assumptions.</p>
-        <ul class="f-list">
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Editable inputs with live recalculation</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Every figure traces to a source label</li>
-        </ul>
-      </div>
-      <div class="f-visual">
-        <div class="mock">
-          <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">DealLens · Investment analysis</div></div>
-          <div style="padding:20px 22px;background:#fff;min-height:300px">
-            <div style="font-size:15px;font-weight:800;color:var(--navy-700)">123 Sample Street · Monthly breakdown</div>
-            <div style="font-size:11px;line-height:2.2;color:var(--ink-2);margin-top:10px">
-              <div style="display:flex;justify-content:space-between"><span>Rent <span style="color:var(--ink-4)">· Zillow est.</span></span><b class="pos">+$2,500</b></div>
-              <div style="display:flex;justify-content:space-between"><span>Vacancy · Management · Maintenance</span><b class="neg">−$450</b></div>
-              <div style="display:flex;justify-content:space-between"><span>Property tax · Insurance</span><b class="neg">−$450</b></div>
-              <div style="display:flex;justify-content:space-between;background:var(--bg-soft);padding:0 6px"><b>NOI before debt &amp; CapEx</b><b>$1,600</b></div>
-              <div style="display:flex;justify-content:space-between"><span>CapEx reserve · Mortgage (P&amp;I)</span><b class="neg">−$1,472</b></div>
-              <div style="display:flex;justify-content:space-between;background:var(--pos-050);color:var(--pos-600);padding:2px 6px;border-radius:4px"><b>Net cash flow</b><b>+$128/mo</b></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Feature D -->
-    <div class="feature-row reverse">
-      <div class="f-copy">
-        <div class="kicker">D · Pro · Rental comps</div>
-        <h3>Estimate monthly rent with nearby rental comps</h3>
-        <p>Check similar active rentals nearby when you need a rent estimate or want to verify one. Use the median of at least three qualifying asking rents, or enter your own estimate.</p>
-        <ul class="f-list">
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Use the median when at least three rentals qualify</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Adjust the radius and see why listings were excluded</li>
-        </ul>
-      </div>
-      <div class="f-visual">
-        <div class="mock">
-          <div class="mock-bar"><div class="dots"><i></i><i></i><i></i></div><div class="url">DealLens · Rental comps</div></div>
-          <div style="padding:20px 22px;background:#fff;min-height:300px">
-            <div style="font-size:15px;font-weight:800;color:var(--navy-700)">Rental comps <span style="font-size:11px;color:var(--ink-3);font-weight:500">· 1 mi radius</span></div>
-            <div style="display:flex;gap:14px;margin-top:12px"><div style="background:var(--teal-050);border:1px solid #C7E6DE;border-radius:8px;padding:10px 14px"><div style="font-size:10px;color:var(--ink-3)">Median asking rent</div><div style="font-size:22px;font-weight:800;color:var(--teal-700)">$2,500/mo</div></div><div style="border:1px solid var(--border);border-radius:8px;padding:10px 14px"><div style="font-size:10px;color:var(--ink-3)">Middle 50%</div><div style="font-size:16px;font-weight:800;color:var(--navy-700);margin-top:4px">$2,400–$2,600</div></div></div>
-            <div style="font-size:11.5px;color:var(--ink-2);margin-top:14px;line-height:2">$2,200 · $2,400 · <b class="pos">$2,500 (median)</b> · $2,600 · $2,800</div>
-            <div style="font-size:10px;color:var(--ink-4);margin-top:8px">Asking rents for similar active rentals. Not signed leases.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Supporting grid -->
-    <div class="fgrid">
-      <div class="fcard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/></svg></div><h3>Global investment settings</h3><p>Define your financing and expense assumptions once; every property uses the same numbers.</p></div>
-      <div class="fcard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5h6v6H5zM13 13h6v6h-6zM11 8h4M8 11v4" stroke-linejoin="round"/></svg></div><h3>Save &amp; compare</h3><p>Pro: keep shortlisted homes in one place and compare two to five properties side by side.</p></div>
-      <div class="fcard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 19h14" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>CSV for Excel</h3><p>Pro: export your analysis as CSV for your own spreadsheet.</p></div>
-      <div class="fcard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h8l4 4v14H6zM14 3v5h4" stroke-linejoin="round"/><path d="M9 13h6M9 17h6" stroke-linecap="round"/></svg></div><h3>PDF reports &amp; printing</h3><p>Pro: preview single-property and shortlist reports with assumptions and rent sources.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 5. METRICS ============ -->
-<section class="section" id="example">
-  <div class="wrap">
-    <div class="center">
-      <div class="eyebrow">Know the numbers</div>
-      <h2 class="section-h">How rental cash flow is calculated</h2>
-      <p class="section-sub">A worked example: start with $2,500 in estimated monthly rent on a $300,000 home. After estimated operating costs, reserves, and the mortgage, about $128 per month is left.</p>
-    </div>
-    <div class="metrics-grid">
-      <div class="metric"><div class="k">Estimated rent</div><div class="v num">$2,500<span style="font-size:14px">/mo</span></div><div class="d">Projected monthly rental income.</div></div>
-      <div class="metric hl"><div class="k">Monthly cash flow</div><div class="v num pos">+$128<span style="font-size:14px">/mo</span></div><div class="d">Cash left after modeled expenses, reserves and mortgage.</div></div>
-      <div class="metric"><div class="k">Cash-on-cash return</div><div class="v num">1.83%</div><div class="d">Annual cash flow ÷ initial cash invested.</div></div>
-      <div class="metric"><div class="k">Cash needed</div><div class="v num">$84,000</div><div class="d">Down payment, closing costs and initial rehab.</div></div>
-      <div class="metric"><div class="k">Cap rate</div><div class="v num">6.40%</div><div class="d">Annual net operating income ÷ purchase price.</div></div>
-      <div class="metric"><div class="k">DSCR</div><div class="v num">1.13x</div><div class="d">Net operating income ÷ debt service (same period).</div></div>
-    </div>
-    <div class="flow-equation">
-      <div class="eq-item"><div class="l">Rent</div><div class="n">$2,500</div></div><span class="eq-arrow">−</span>
-      <div class="eq-item"><div class="l">Operating costs</div><div class="n r">$900</div></div><span class="eq-arrow">=</span>
-      <div class="eq-item"><div class="l">Monthly NOI</div><div class="n">$1,600</div></div><span class="eq-arrow">−</span>
-      <div class="eq-item"><div class="l">CapEx reserve</div><div class="n r">$50</div></div><span class="eq-arrow">−</span>
-      <div class="eq-item"><div class="l">Mortgage (P&amp;I)</div><div class="n r">~$1,422</div></div><span class="eq-arrow">=</span>
-      <div class="eq-item"><div class="l">Cash flow</div><div class="n g">~$128</div></div>
-    </div>
-    <p class="metrics-note">Assumptions: 25% down · 6.5% annual interest · 30-year loan · tax $300/mo · insurance $150/mo · no HOA confirmed · 5% vacancy · 8% management · 5% repairs · 2% capital expenditure reserve · 3% closing costs · $0 initial rehab and other operating costs. These figures are illustrative.</p>
-    <p class="metrics-note"><a class="text-link" href="rental-cash-flow-calculator.html">Use the free rental cash flow calculator with your own numbers →</a></p>
-  </div>
-</section>
-
-<!-- ============ 7. PREVIEW ============ -->
-<section class="section" id="preview">
-  <div class="wrap">
-    <div class="center">
-      <div class="eyebrow">Try DealLens</div>
-      <h2 class="section-h">Try the workflow before paying</h2>
-      <p class="section-sub">Check the calculations with fictional homes here, or install DealLens and screen a real Zillow search with your own numbers.</p>
-    </div>
-    <div class="price-cards">
-      <article class="price-card">
-        <h3 class="plan">Website walkthrough</h3>
-        <p class="desc">Follow five steps from a Zillow search to a rental shortlist. The examples use fictional homes.</p>
-        <a href="#how" class="btn btn-outline btn-block">Open the walkthrough</a>
-      </article>
-      <article class="price-card pro">
-        <h3 class="plan">DealLens for Chrome</h3>
-        <p class="desc">Analyze individual homes free and try up to three successful Deal Finder scans per browser profile. No sign-in or payment required.</p>
-        <a href="https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok" class="btn btn-accent btn-block store-cta">View on Chrome Web Store</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FREE VS PRO ============ -->
 <section class="section soft" id="pricing" aria-labelledby="pricing-heading">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Free &amp; Pro</div>
-      <h2 class="section-h" id="pricing-heading">DealLens pricing and feature comparison</h2>
-      <p class="section-sub">Try the core workflow first. Buy Pro inside the extension only if you want unlimited scans, rental comps or reporting.</p>
+      <h2 class="section-h" id="pricing-heading">Try DealLens before you pay</h2>
+      <p class="section-sub">Analyze individual Zillow listings for free. Upgrade when you want unlimited search-page scans and tools to compare your shortlist.</p>
     </div>
     <div class="price-cards">
       <article class="price-card">
         <h3 class="plan">DealLens Free</h3><p class="plan-price">$0</p>
-        <p class="desc">Analyze one eligible Zillow listing at a time with no account required.</p>
-        <ul class="plan-features"><li>Monthly cash flow, estimated rent, cash needed and returns</li><li>Expense breakdown and editable financing and rent assumptions</li><li>Three successful search-page scans per browser profile, with no account required</li></ul>
-        <a href="rental-cash-flow-calculator.html" class="btn btn-outline btn-block">Try the free calculator</a>
+        <p class="plan-terms">No account required</p>
+        <div class="plan-includes">
+          <p>Included in Free</p>
+          <ul class="plan-features">
+            <li>Analyze individual Zillow listings</li>
+            <li>See monthly cash flow, cash needed, and estimated returns</li>
+            <li>Edit rent, financing, and expenses</li>
+            <li>Run 3 free search-page scans per browser profile</li>
+            <li>Filter scanned homes by budget and cash flow</li>
+            <li>Fill missing rents by ZIP code and bedroom count</li>
+          </ul>
+        </div>
       </article>
-      <article class="price-card pro">
-        <h3 class="plan">DealLens Pro</h3><p class="plan-price">$199 <small>USD · one-time purchase</small></p>
-        <p class="desc">Lifetime access for investors screening multiple properties. Applicable tax is calculated at checkout.</p>
-        <ul class="plan-features"><li>Everything in Free, plus unlimited Deal Finder scans of Zillow results pages</li><li>Live rental comps and median asking rent</li><li>Save and compare two to five properties, then export CSV or PDF reports</li></ul>
-        <a href="https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok" class="btn btn-outline btn-block">Get DealLens for Chrome</a>
+      <article class="price-card">
+        <h3 class="plan">Pro Monthly</h3><p class="plan-price">$12 <small>/ month</small></p>
+        <p class="plan-terms">Renews monthly</p>
+        <div class="plan-includes">
+          <p>Everything in Free, plus</p>
+          <ul class="plan-features">
+            <li>Unlimited scans of loaded Zillow search pages</li>
+            <li>Check nearby rental listings for a rent estimate</li>
+            <li>Save deals and compare 2–5 homes side by side</li>
+            <li>Export CSV or printable PDF reports</li>
+          </ul>
+        </div>
+      </article>
+      <article class="price-card price-card-yearly">
+        <h3 class="plan">Pro Yearly</h3><p class="plan-price">$99 <small>/ year</small></p>
+        <p class="plan-terms">Renews annually</p>
+        <div class="plan-includes">
+          <p>Everything in Free, plus</p>
+          <ul class="plan-features">
+            <li>Unlimited scans of loaded Zillow search pages</li>
+            <li>Check nearby rental listings for a rent estimate</li>
+            <li>Save deals and compare 2–5 homes side by side</li>
+            <li>Export CSV or printable PDF reports</li>
+          </ul>
+        </div>
+        <p class="plan-savings"><strong>Save $45</strong> vs. 12 monthly payments</p>
+      </article>
+      <article class="price-card">
+        <h3 class="plan">Pro Lifetime</h3><p class="plan-price">$199 <small>once</small></p>
+        <p class="plan-terms">No automatic renewal</p>
+        <div class="plan-includes">
+          <p>Everything in Free, plus</p>
+          <ul class="plan-features">
+            <li>Unlimited scans of loaded Zillow search pages</li>
+            <li>Check nearby rental listings for a rent estimate</li>
+            <li>Save deals and compare 2–5 homes side by side</li>
+            <li>Export CSV or printable PDF reports</li>
+          </ul>
+        </div>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- ============ 8. DATA TRANSPARENCY ============ -->
-<section class="section soft" id="data-sources">
-  <div class="wrap">
-    <div class="trust-grid">
-      <div>
-        <div class="eyebrow">Transparency</div>
-        <h2 class="section-h">Where the numbers come from</h2>
-        <p class="section-sub">DealLens reads listing information already loaded on the current Zillow page and combines it with your estimates. Each calculation shows which inputs it used.</p>
-        <div class="source-legend">
-          <span class="source-chip"><i style="background:var(--navy-600)"></i>Listing data</span>
-          <span class="source-chip"><i style="background:var(--teal-600)"></i>Zillow est.</span>
-          <span class="source-chip"><i style="background:var(--pos-600)"></i>Rental comps</span>
-          <span class="source-chip"><i style="background:var(--missing-600)"></i>Your assumption</span>
-        </div>
-        <div class="missing-demo"><b>Rent unavailable</b> — when a rent estimate isn't present and no comparable rent is chosen, DealLens shows “—” and asks you to add rent. Missing data is never replaced with an invented number.</div>
+    <div class="pricing-next center">
+      <div class="pricing-actions">
+        <a href="https://chromewebstore.google.com/detail/deallens-zillow-rental-ca/phgdpocmoipobanblckdgeegnehkidok" class="btn btn-primary">Add to Chrome</a>
+        <a href="rental-cash-flow-calculator.html" class="text-link">Try the free calculator</a>
       </div>
-      <div class="f-copy" style="padding-left:8px">
-        <ul class="f-list">
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Available Zillow listing information on the current page</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Zillow rent estimates when present</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Your selected nearby asking-rent comparisons</li>
-          <li><svg width="18" height="18" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#E8F4EC"/><path d="m5 8.2 2 2 4-4.2" fill="none" stroke="#087443" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Financing and expense assumptions you enter</li>
-        </ul>
-        <p style="margin-top:18px;font-size:14px;color:var(--ink-2)">Calculations, free scan history, settings, and saved properties stay in the browser. <a class="text-link" href="#example">See the calculation example →</a></p>
-        <p style="margin-top:14px;font-size:13px;color:var(--ink-3)">DealLens is independent of Zillow. Verify rent and expenses before making a purchase decision.</p>
-      </div>
+      <p>All paid plans include the same Pro features. To upgrade, open DealLens in Chrome and select <strong>View Pro plans</strong>.</p>
+      <p>Prices are in USD. Stripe calculates applicable taxes at checkout.</p>
     </div>
   </div>
 </section>
@@ -651,12 +617,13 @@
       <article class="resource-card"><p class="eyebrow">Free online tool</p><h3><a href="rental-cash-flow-calculator.html">Rental cash flow calculator</a></h3><p>Enter purchase price, estimated rent, financing and expenses. Get monthly cash flow, cash needed, cap rate and cash-on-cash return with a transparent formula.</p><a class="text-link" href="rental-cash-flow-calculator.html" aria-label="Open rental cash flow calculator">Calculate cash flow →</a></article>
       <article class="resource-card"><p class="eyebrow">Step-by-step guide</p><h3><a href="zillow-rental-property-analysis.html">How to analyze rental properties on Zillow</a></h3><p>Screen single-family homes, estimate rental costs and compare candidates using one set of assumptions.</p><a class="text-link" href="zillow-rental-property-analysis.html" aria-label="Read Zillow rental property analysis guide">Read the Zillow guide →</a></article>
       <article class="resource-card"><p class="eyebrow">Rent estimation guide</p><h3><a href="rental-comps.html">How to find comparable rentals</a></h3><p>Choose similar homes, calculate the median asking rent and understand the limits of rental comparables.</p><a class="text-link" href="rental-comps.html" aria-label="Read rental comparables guide">Read the rental comps guide →</a></article>
+      <article class="resource-card"><p class="eyebrow">Missing rent guide</p><h3><a href="zillow-rent-zestimate-missing.html">What if Zillow’s Rent Zestimate is missing?</a></h3><p>Check the listing, use nearby asking rents and test what a lower rent would do to your cash flow.</p><a class="text-link" href="zillow-rent-zestimate-missing.html">Find a usable rent estimate →</a></article>
     </div>
   </div>
 </section>
 
 <!-- ============ 9. FAQ ============ -->
-<section class="section" id="faq" aria-labelledby="faq-heading">
+<section class="section soft" id="faq" aria-labelledby="faq-heading">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">FAQ</div>
@@ -702,7 +669,7 @@
       </details>
       <details class="faq-item" id="pro-price">
         <summary class="faq-q">How much does DealLens Pro cost?<span class="plus" aria-hidden="true">+</span></summary>
-        <p class="faq-a">DealLens Pro is priced at $199 USD for lifetime access, with a one-time payment and no automatic renewal. Applicable taxes are calculated at checkout. The free plan does not require payment.</p>
+        <p class="faq-a">DealLens Pro costs $12 USD per month, $99 USD per year, or $199 USD once for lifetime access. All three plans include the same Pro features. Monthly and yearly plans renew automatically; you can stop future renewals through <strong>Manage or cancel subscription</strong> in DealLens. Lifetime access has no renewal. Stripe calculates applicable taxes at checkout.</p>
       </details>
       <details class="faq-item" id="availability">
         <summary class="faq-q">Is DealLens available on the Chrome Web Store?<span class="plus" aria-hidden="true">+</span></summary>
@@ -736,8 +703,8 @@
         <a href="index.html" class="logo"><svg width="24" height="24" viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#0C9A8B"/><path d="M7 14.5 14 9l7 5.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 13.5V19h9v-5.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 17.3h8" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>DealLens</a>
         <p>Rental investment analysis for Zillow.</p>
       </div>
-      <div class="foot-col"><h2>Product</h2><a href="#how">How It Works</a><a href="#features">How estimates work</a><a href="#preview">Chrome preview</a><a href="#pricing">Free vs Pro</a></div>
-      <div class="foot-col"><h2>Resources</h2><a href="rental-cash-flow-calculator.html">Rental cash flow calculator</a><a href="zillow-rental-property-analysis.html">Zillow investment guide</a><a href="rental-comps.html">Rental comps guide</a><a href="#faq">FAQ</a><a href="#data-sources">Data sources</a></div>
+      <div class="foot-col"><h2>Product</h2><a href="#how">How It Works</a><a href="#features">How estimates work</a><a href="#example">Worked example</a><a href="#pricing">Free vs Pro</a></div>
+      <div class="foot-col"><h2>Resources</h2><a href="rental-cash-flow-calculator.html">Rental cash flow calculator</a><a href="zillow-rental-property-analysis.html">Zillow investment guide</a><a href="rental-comps.html">Rental comps guide</a><a href="zillow-rent-zestimate-missing.html">Missing Rent Zestimate</a><a href="#faq">FAQ</a><a href="#data-sources">Data sources</a></div>
     </div>
     <div class="foot-bottom">
       <p>© 2026 DealLens.</p>
@@ -749,5 +716,6 @@
 </footer>
 
 <script src="assets/site.js" defer></script>
+<script src="assets/demo.js" defer></script>
 </body>
 </html>

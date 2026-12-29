@@ -14,11 +14,12 @@ Open `http://127.0.0.1:4173`. No build step or backend is required. All informat
 - `rental-cash-flow-calculator.html`: interactive calculator and worked formulas for cash flow, cash-on-cash return, cap rate and DSCR.
 - `zillow-rental-property-analysis.html`: property screening workflow and due diligence checklist.
 - `rental-comps.html`: rent estimation, median calculation and comparable selection rules.
-- `robots.txt` and `sitemap.xml`: crawlable site and canonical HTTPS URLs for all four pages.
+- `zillow-rent-zestimate-missing.html`: what to do when the Zillow search or property page has no rent estimate, with a cash flow example at three rent levels.
+- `robots.txt` and `sitemap.xml`: crawlable site and canonical HTTPS URLs for all five pages.
 - `llms.txt`: optional plain-text resource map for AI systems. The HTML pages remain the primary source for search and AI answers.
 - `assets/social-preview.png`: 1200×630 social image shared in Open Graph and Twitter metadata.
 
-Canonical and social URLs, schema.org IDs, sitemap and the resource map use `https://deallens.cc/`. Serve the homepage at `/` and the three guides at their `.html` paths. After deploying, confirm those URLs work publicly and submit `/sitemap.xml` to Google Search Console and Bing Webmaster Tools. Update both the visible FAQ and its JSON-LD whenever answers change. The calculator's formulas should stay aligned with `../src/lib/model.ts`. Structured data describes the actual site and product; no review or rating data is fabricated.
+Canonical and social URLs, schema.org IDs, sitemap and the resource map use `https://deallens.cc/`. Serve the homepage at `/` and the calculator and guides at their existing `.html` paths. After deploying, confirm those URLs work publicly and submit `/sitemap.xml` to Google Search Console and Bing Webmaster Tools. Update both the visible FAQ and its JSON-LD whenever answers change. The calculator's formulas should stay aligned with `../src/lib/model.ts`. Structured data describes the actual site and product; no review or rating data is fabricated.
 
 ## Chrome Web Store
 
