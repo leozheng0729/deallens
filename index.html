@@ -402,131 +402,43 @@
 
     <div class="tour" aria-label="DealLens product demos">
       <div class="tour-tabs" role="tablist" aria-label="Choose a demo" hidden>
-        <button type="button" id="tour-batch-tab" role="tab" aria-selected="true" aria-controls="tour-batch">Batch analysis <small>20 sec</small></button>
-        <button type="button" id="tour-single-tab" role="tab" aria-selected="false" aria-controls="tour-single" tabindex="-1">Single-property analysis <small>10 sec</small></button>
+        <button type="button" id="tour-batch-tab" role="tab" aria-selected="true" aria-controls="tour-batch">Batch analysis <small>47 sec</small></button>
+        <button type="button" id="tour-single-tab" role="tab" aria-selected="false" aria-controls="tour-single" tabindex="-1">Single-property analysis <small>7 sec</small></button>
       </div>
 
-      <section class="tour-panel" id="tour-batch" data-film="batch" data-scene="browse" aria-labelledby="tour-batch-tab">
-        <div class="tour-window" aria-hidden="true">
-          <div class="tour-browser"><span class="tour-dots"><i></i><i></i><i></i></span><span class="tour-url">zillow.com · Austin, TX homes for sale</span><span class="tour-sample">Fictional listings</span></div>
-          <div class="tour-viewport">
-            <div class="tour-camera">
-              <div class="tour-page tour-search" data-scenes="browse scan results">
-                <div class="tour-toolbar"><span class="tour-brand"><img src="assets/icon.png" width="20" height="20" alt=""> DealLens</span><span class="tour-ui-btn" data-point="analyze">Analyze this page</span><span class="tour-ui-btn secondary">Deal Finder</span><span class="tour-toolbar-count" data-count>4 loaded listings</span></div>
-                <div class="tour-results-heading"><div><span class="tour-search-label">Sample search</span><span class="tour-mobile-count" data-mobile-count>4 loaded listings</span><strong>Austin, TX homes for sale</strong></div><span class="tour-status">Current page</span></div>
-                <div class="tour-properties">
-                  <article class="tour-property">
-                    <div class="tour-house tour-house-a"><i></i></div>
-                    <div class="tour-property-name"><b>$300,000</b><span>123 Sample Street</span></div>
-                    <div class="demo-listing-panel tour-estimate" data-flow="positive"><span>Cash flow</span><strong>+$128<small>/mo</small></strong><span>Cash needed · $84,000</span></div>
-                    <div class="tour-loading"><i></i> Analyzing…</div>
-                  </article>
-                  <article class="tour-property">
-                    <div class="tour-house tour-house-b"><i></i></div>
-                    <div class="tour-property-name"><b>$240,000</b><span>101 Example Lane</span></div>
-                    <div class="demo-listing-panel tour-estimate" data-flow="positive"><span>Cash flow</span><strong>+$312<small>/mo</small></strong><span>Cash needed · $67,200</span></div>
-                    <div class="tour-loading"><i></i> Analyzing…</div>
-                  </article>
-                  <article class="tour-property">
-                    <div class="tour-house tour-house-c"><i></i></div>
-                    <div class="tour-property-name"><b>$350,000</b><span>202 Demo Avenue</span></div>
-                    <div class="demo-listing-panel tour-estimate" data-flow="negative"><span>Cash flow</span><strong>−$159<small>/mo</small></strong><span>Cash needed · $98,000</span></div>
-                    <div class="tour-loading"><i></i> Analyzing…</div>
-                  </article>
-                  <article class="tour-property">
-                    <div class="tour-house tour-house-d"><i></i></div>
-                    <div class="tour-property-name"><b>$280,000</b><span>303 Model Court</span></div>
-                    <div class="demo-listing-panel tour-estimate" data-flow="missing"><span>Needs data</span><strong>—</strong><span>Monthly rent missing</span></div>
-                    <div class="tour-loading"><i></i> Analyzing…</div>
-                  </article>
-                </div>
-              </div>
-              <div class="tour-page tour-finder" data-scenes="filter repair" hidden>
-                <div class="tour-toolbar"><span class="tour-brand"><img src="assets/icon.png" width="20" height="20" alt=""> Deal Finder</span><span class="tour-toolbar-count">Current page only</span></div>
-                <div class="tour-finder-body">
-                  <div class="tour-fields">
-                    <div class="tour-field" data-point="budget"><span>Max cash needed</span><b data-budget>Any</b></div>
-                    <div class="tour-field" data-point="cashflow"><span>Min monthly cash flow</span><b data-cash-flow>Any</b></div>
-                  </div>
-                  <div class="tour-groups"><span data-all>All 4</span><span data-matches>Matches 1</span><span data-point="needs" data-needs>Needs data 1</span></div>
-                  <div class="tour-finder-list">
-                    <div class="tour-finder-row tour-keep"><div><b>101 Example Lane</b><small>$67,200 cash needed</small></div><strong class="pos">+$312/mo</strong></div>
-                    <div class="tour-finder-row tour-drop"><div><b>123 Sample Street</b><small>$84,000 cash needed</small></div><strong class="pos">+$128/mo</strong></div>
-                    <div class="tour-finder-row tour-drop"><div><b>202 Demo Avenue</b><small>$98,000 cash needed</small></div><strong class="neg">−$159/mo</strong></div>
-                    <div class="tour-finder-row tour-repair-row"><div><b>303 Model Court</b><small data-rent-label>Monthly rent missing</small></div><span class="tour-ui-btn" data-point="rent">Add rent</span><strong class="tour-repaired-value pos">+$203/mo</strong></div>
-                  </div>
-                  <div class="tour-rent-editor"><span>Estimated monthly rent</span><div class="tour-field" data-point="rent-entry"><b data-rent-value>$</b><small>/mo</small></div><span class="tour-ui-btn" data-point="save-rent">Save rent</span></div>
-                  <div class="tour-match-note" data-match-note>1 home meets both targets</div>
-                </div>
-              </div>
-              <div class="tour-pointer" data-pointer hidden><svg viewBox="0 0 24 28" width="22" height="25" fill="#14263b" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"><path d="M3 2v20l5.3-4 3.8 8 3.6-1.8-3.9-8.2 6.8-.7z"/></svg></div>
-            </div>
+      <section class="tour-panel" id="tour-batch" aria-labelledby="tour-batch-tab">
+        <figure class="walkthrough walkthrough-home">
+          <div class="walkthrough-player">
+            <video data-loop-video controls muted loop playsinline preload="none" poster="assets/walkthroughs/batch-poster.jpg" aria-label="Screen recording: screen multiple Zillow listings with Deal Finder">
+              <source src="https://github.com/leozheng0729/source/releases/download/extension/deal-mutiple.mp4" type="video/mp4">
+            </video>
           </div>
-        </div>
-
-        <div class="tour-meta">
-          <div class="tour-caption"><p class="tour-kicker" data-progress>Batch analysis · 1 / 5</p><h3 data-title>One Zillow page, four possible deals</h3><p data-caption>See the homes Zillow has already loaded and analyze them together.</p></div>
-          <div class="tour-controls" data-controls hidden>
-            <button type="button" class="btn btn-primary tour-play" data-play>▶ Play demo</button>
-            <button type="button" class="btn btn-outline" data-replay>Replay</button>
-            <button type="button" class="tour-arrow" data-prev aria-label="Previous scene">←</button>
-            <button type="button" class="tour-arrow" data-next aria-label="Next scene">→</button>
-          </div>
-        </div>
-        <div class="tour-timeline" aria-label="Batch demo scenes" data-chapters hidden>
-          <button type="button">1. Search</button><button type="button">2. Scan</button><button type="button">3. Results</button><button type="button">4. Filter</button><button type="button">5. Fill rent</button>
-        </div>
-        <noscript><p class="note-inline">Scan the loaded listings, set cash needed to $80,000 or less and monthly cash flow to $200 or more, then add rent for any home that needs it.</p></noscript>
+          <figcaption>
+            <h3>Screen multiple Zillow listings</h3>
+            <p>Use <strong>Deal Finder</strong> to scan the homes already loaded on a Zillow results page and narrow the list by cash needed and monthly cash flow.</p>
+            <a href="https://github.com/leozheng0729/source/releases/download/extension/deal-mutiple.mp4">Open the MP4</a>
+            <span aria-hidden="true"> · </span><a href="find-cash-flowing-rentals-on-zillow.html">Follow the written example</a>
+          </figcaption>
+        </figure>
       </section>
 
-      <section class="tour-panel" id="tour-single" data-film="single" data-scene="listing" aria-labelledby="tour-single-tab">
-        <div class="tour-window" aria-hidden="true">
-          <div class="tour-viewport">
-            <div class="tour-camera">
-              <div class="tour-browser"><span class="tour-dots"><i></i><i></i><i></i></span><span class="tour-url">zillow.com · 123 Sample Street</span><span class="tour-sample">Fictional listing</span><span class="tour-extension-icon" data-point="extension"><img src="assets/icon.png" width="22" height="22" alt=""></span></div>
-              <div class="tour-page tour-single">
-                <div class="tour-zillow-header"><strong>Zillow</strong><span>Home details</span></div>
-                <div class="tour-single-body">
-                  <div class="tour-single-listing"><div class="tour-house tour-house-a"><i></i></div><span>Single-family home for sale</span><strong>$300,000</strong><b>123 Sample Street</b><small>3 beds · 2 baths · 1,600 sq ft</small></div>
-                </div>
-                <div class="tour-extension-popup">
-                  <div class="tour-popup-heading"><img src="assets/icon.png" width="32" height="32" alt=""><div><b>DealLens</b><small>Rental cash flow calculator for Zillow</small></div></div>
-                  <p class="tour-popup-status"><i></i> On a Zillow listing</p>
-                  <p class="tour-popup-free">Free single-property analysis. No sign-in.</p>
-                  <span class="tour-ui-btn" data-point="investment">Investment analysis <small>Free</small></span>
-                  <div class="tour-popup-assumptions"><b>Your assumptions</b><dl><div><dt>Down payment</dt><dd>25%</dd></div><div><dt>Rate</dt><dd>6.5%</dd></div><div><dt>Term</dt><dd>30 years</dd></div></dl></div>
-                </div>
-                <div class="tour-single-analysis">
-                  <div class="tour-analysis-heading"><div><b>Investment analysis</b><p>Free single-property analysis · No sign-in required</p></div><span>×</span></div>
-                  <div class="tour-analysis-body" data-analysis-body>
-                    <div class="tour-analysis-property"><b>123 Sample Street</b><small>3 bd · 2 ba · 1,600 sqft · Single-family</small></div>
-                    <div class="tour-analysis-price"><div><span>Listing price</span><b>$300,000</b></div><div><span>Modeled price</span><b>$300,000</b></div><span class="tour-status">Edit numbers</span></div>
-                    <div class="tour-single-total" data-point="metrics"><div><span>Cash flow</span><strong class="pos">+$128<small>/mo</small></strong></div><div><span>Cash-on-cash</span><strong>1.83%</strong></div><div><span>Cash needed</span><strong>$84,000</strong></div></div>
-                    <div class="tour-single-rent"><span>Est. rent <b>$2,500/mo</b></span><span>Zillow estimate</span></div>
-                    <div class="tour-single-breakdown" data-point="breakdown"><b>Monthly breakdown</b><table class="tour-expenses"><thead><tr><th>Item</th><th>Monthly</th><th>Source</th></tr></thead><tbody><tr><td>Estimated rent</td><td>$2,500</td><td>Zillow estimate</td></tr><tr><td>Operating costs</td><td>−$900</td><td>Your assumptions</td></tr><tr><td>Repair reserve</td><td>−$50</td><td>2% of rent</td></tr><tr><td>Mortgage</td><td>≈ −$1,422</td><td>Principal &amp; interest</td></tr><tr><td>Estimated cash flow</td><td>≈ +$128</td><td>After modeled costs</td></tr></tbody></table></div>
-                  </div>
-                </div>
-              </div>
-              <div class="tour-pointer" data-pointer hidden><svg viewBox="0 0 24 28" width="22" height="25" fill="#14263b" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"><path d="M3 2v20l5.3-4 3.8 8 3.6-1.8-3.9-8.2 6.8-.7z"/></svg></div>
-            </div>
+      <section class="tour-panel" id="tour-single" aria-labelledby="tour-single-tab">
+        <figure class="walkthrough walkthrough-home">
+          <div class="walkthrough-player">
+            <video data-loop-video controls muted loop playsinline preload="none" poster="assets/walkthroughs/single-poster.jpg" aria-label="Screen recording: analyze one Zillow listing with DealLens">
+              <source src="https://github.com/leozheng0729/source/releases/download/extension/deal-single.mp4" type="video/mp4">
+            </video>
           </div>
-        </div>
-        <div class="tour-meta">
-          <div class="tour-caption"><p class="tour-kicker" data-progress>Single-property analysis · 1 / 3</p><h3 data-title>Open DealLens on a Zillow listing</h3><p data-caption>On the home’s detail page, click the DealLens icon in Chrome’s toolbar.</p></div>
-          <div class="tour-controls" data-controls hidden>
-            <button type="button" class="btn btn-primary tour-play" data-play>▶ Play demo</button>
-            <button type="button" class="btn btn-outline" data-replay>Replay</button>
-            <button type="button" class="tour-arrow" data-prev aria-label="Previous scene">←</button>
-            <button type="button" class="tour-arrow" data-next aria-label="Next scene">→</button>
-          </div>
-        </div>
-        <div class="tour-timeline" aria-label="Single-property demo scenes" data-chapters hidden>
-          <button type="button">1. Listing</button><button type="button">2. Analyze</button><button type="button">3. Breakdown</button>
-        </div>
-        <noscript><p class="note-inline">Open a Zillow listing, click the DealLens icon in Chrome, and select Investment analysis. The right-hand panel shows the estimated monthly cash flow, cash needed, and a cost breakdown.</p></noscript>
+          <figcaption>
+            <h3>Analyze one Zillow listing</h3>
+            <p>Open DealLens on the listing and choose <strong>Investment analysis</strong>. Check the estimated cash flow, cash needed and what’s included in the monthly breakdown.</p>
+            <a href="https://github.com/leozheng0729/source/releases/download/extension/deal-single.mp4">Open the MP4</a>
+            <span aria-hidden="true"> · </span><a href="will-this-zillow-listing-cash-flow.html">Follow the written example</a>
+          </figcaption>
+        </figure>
       </section>
     </div>
-    <p class="note-inline tour-foot">The demo plays when it comes into view. You can pause it or choose a scene below the preview. Estimates are illustrative; batch analysis covers only the listings Zillow has loaded on the current page.</p>
+    <p class="note-inline tour-foot">The selected recording loops silently while in view. Use the player controls to pause or skip ahead.</p>
   </div>
 </section>
 
@@ -614,11 +526,14 @@
       <p class="section-sub">Practical guides with formulas, examples and a checklist for evaluating long-term US single-family rentals.</p>
     </div>
     <div class="resource-grid">
+      <article class="resource-card"><p class="eyebrow">Start with one home</p><h3><a href="will-this-zillow-listing-cash-flow.html">Will this Zillow listing cash flow as a rental?</a></h3><p>Follow the $300,000 sample house and see how a lower monthly rent turns a $128 surplus into a $272 loss.</p><a class="text-link" href="will-this-zillow-listing-cash-flow.html">Run the sample numbers →</a></article>
+      <article class="resource-card"><p class="eyebrow">Screen a search page</p><h3><a href="find-cash-flowing-rentals-on-zillow.html">Find cash-flowing rentals without opening every listing</a></h3><p>Scan the Zillow homes already loaded on your page and shortlist the ones estimated to leave at least $200 a month.</p><a class="text-link" href="find-cash-flowing-rentals-on-zillow.html">See the Deal Finder steps →</a></article>
       <article class="resource-card"><p class="eyebrow">Free online tool</p><h3><a href="rental-cash-flow-calculator.html">Rental cash flow calculator</a></h3><p>Enter purchase price, estimated rent, financing and expenses. Get monthly cash flow, cash needed, cap rate and cash-on-cash return with a transparent formula.</p><a class="text-link" href="rental-cash-flow-calculator.html" aria-label="Open rental cash flow calculator">Calculate cash flow →</a></article>
       <article class="resource-card"><p class="eyebrow">Step-by-step guide</p><h3><a href="zillow-rental-property-analysis.html">How to analyze rental properties on Zillow</a></h3><p>Screen single-family homes, estimate rental costs and compare candidates using one set of assumptions.</p><a class="text-link" href="zillow-rental-property-analysis.html" aria-label="Read Zillow rental property analysis guide">Read the Zillow guide →</a></article>
       <article class="resource-card"><p class="eyebrow">Rent estimation guide</p><h3><a href="rental-comps.html">How to find comparable rentals</a></h3><p>Choose similar homes, calculate the median asking rent and understand the limits of rental comparables.</p><a class="text-link" href="rental-comps.html" aria-label="Read rental comparables guide">Read the rental comps guide →</a></article>
       <article class="resource-card"><p class="eyebrow">Missing rent guide</p><h3><a href="zillow-rent-zestimate-missing.html">What if Zillow’s Rent Zestimate is missing?</a></h3><p>Check the listing, use nearby asking rents and test what a lower rent would do to your cash flow.</p><a class="text-link" href="zillow-rent-zestimate-missing.html">Find a usable rent estimate →</a></article>
     </div>
+    <p class="center resource-library-link"><a class="btn btn-outline" href="guides.html">Browse all rental guides</a></p>
   </div>
 </section>
 
@@ -704,7 +619,7 @@
         <p>Rental investment analysis for Zillow.</p>
       </div>
       <div class="foot-col"><h2>Product</h2><a href="#how">How It Works</a><a href="#features">How estimates work</a><a href="#example">Worked example</a><a href="#pricing">Free vs Pro</a></div>
-      <div class="foot-col"><h2>Resources</h2><a href="rental-cash-flow-calculator.html">Rental cash flow calculator</a><a href="zillow-rental-property-analysis.html">Zillow investment guide</a><a href="rental-comps.html">Rental comps guide</a><a href="zillow-rent-zestimate-missing.html">Missing Rent Zestimate</a><a href="#faq">FAQ</a><a href="#data-sources">Data sources</a></div>
+      <div class="foot-col"><h2>Resources</h2><a href="guides.html">Rental investment guides</a><a href="rental-cash-flow-calculator.html">Rental cash flow calculator</a><a href="zillow-rental-property-analysis.html">Zillow investment guide</a><a href="rental-comps.html">Rental comps guide</a><a href="zillow-rent-zestimate-missing.html">Missing Rent Zestimate</a><a href="#faq">FAQ</a><a href="#data-sources">Data sources</a></div>
     </div>
     <div class="foot-bottom">
       <p>© 2026 DealLens.</p>
@@ -715,7 +630,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js" defer></script>
 <script src="assets/demo.js" defer></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

@@ -288,6 +288,21 @@ button{cursor:pointer;border:none;background:none}
 .resource-card p:not(.eyebrow){color:var(--ink-2);font-size:14.5px;line-height:1.7}
 .resource-card .text-link{font-size:14px;margin-top:auto;align-self:flex-start}
 
+/* ---------- Screen recordings ---------- */
+.walkthrough{margin:20px 0 26px}
+.walkthrough-player{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1918 / 1080;background:var(--bg-soft);border:1px solid var(--border-strong);border-radius:var(--r-lg)}
+.walkthrough-player video,.walkthrough-cover,.walkthrough-cover img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.walkthrough-cover{z-index:1;padding:0;border:0;cursor:pointer;background:var(--bg-soft);transition:opacity .18s ease-out,visibility 0s linear .18s}
+.walkthrough-cover[data-ready]{opacity:0;visibility:hidden;pointer-events:none}
+.walkthrough-cover span{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:var(--r-pill);background:var(--navy-800);color:#fff;font-size:13px;font-weight:700;line-height:1.4}
+.walkthrough-cover:focus-visible span{outline:2px solid white;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.walkthrough-cover{transition:none}}
+.walkthrough figcaption{margin-top:10px;color:var(--ink-2);font-size:14px;line-height:1.65}
+.walkthrough figcaption a{color:var(--teal-700);font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.walkthrough-home .walkthrough-player{box-shadow:var(--sh-md)}
+.walkthrough figcaption h3{margin:0 0 4px;color:var(--navy-700);font-size:18px}
+.walkthrough figcaption p{margin:0 0 5px}
+
 /* ---------- Indexable guides and calculator ---------- */
 .guide-main{background:linear-gradient(180deg,#F7F9FC 0px,#fff 420px)}
 .guide-wrap{max-width:1120px;padding-top:26px;padding-bottom:84px}
@@ -306,6 +321,14 @@ button{cursor:pointer;border:none;background:none}
 .guide-article p.eyebrow{margin:0}
 .guide-article ul,.guide-article ol{padding-left:24px;margin:12px 0 20px}
 .guide-article li+li{margin-top:7px}
+.guide-article .guide-library-list li+li{margin-top:15px}
+.guide-library-list p{margin:2px 0 0}
+.guide-figure{margin:24px 0 30px}
+.guide-figure img{display:block;width:100%;height:auto;border:1px solid var(--border-soft);border-radius:var(--r-lg)}
+.guide-figure figcaption{margin-top:8px;font-size:14px;color:var(--ink-2)}
+.guide-more{border-top:1px solid var(--border-soft);margin-top:36px}
+.guide-more h2{margin-top:26px}
+.resource-library-link{margin-top:24px}
 .guide-toc{background:var(--bg-soft);border:1px solid var(--border-soft);border-radius:var(--r-lg);padding:12px 22px;margin:24px 0 36px}
 .guide-toc ol{margin:5px 0}
 .table-scroll{max-width:100%;overflow:auto;margin:22px 0;border:1px solid var(--border);border-radius:var(--r-md);background:#fff}
